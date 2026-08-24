@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Brand background color to match app icon -->
+    <item>
+        <shape android:shape="rectangle" xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid android:color="#FF2E3A8C" />
+        </shape>
+    </item>
+
+    <!-- Center the app logo on the splash screen -->
+    <item android:gravity="center" android:drawable="@drawable/logo_circle" />
+</layer-list>
